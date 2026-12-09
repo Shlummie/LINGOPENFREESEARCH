@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite3*
+*.log
+*.part
+settings.json
+cache/
+packets/
+reports/
